@@ -13,6 +13,7 @@ public class App {
         students.add(new Student(101, "Badri", "DevOps"));
         students.add(new Student(102, "Ravi", "Java"));
         students.add(new Student(103, "Kiran", "Linux"));
+        students.add(new Student(104, "sunil", "python"));
 
         System.out.println("STUDENT MANAGEMENT SYSTEM");
         System.out.println("--------------------------");
